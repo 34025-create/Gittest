@@ -1,4 +1,4 @@
-import sqlite3 from "sqlite3";
+import sqlite3 from "sqlite3"
 import { open } from "sqlite";
 
 async function initDB() {
@@ -14,7 +14,7 @@ async function initDB() {
     );
   `);
 
-  await db.run(`INSERT OR REPLACE INTO users (id, password) VALUES (?, ?)`, [
+  aait db.run(`INSERT OR REPLACE INTO users (id, password) VALUES (?, ?)`, [
     "34025",
     "test",
   ]);
