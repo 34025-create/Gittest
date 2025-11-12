@@ -14,7 +14,7 @@ async function initDB() {
     );
   `);
 
-  aait db.run(`INSERT OR REPLACE INTO users (id, password) VALUES (?, ?)`, [
+  await db.run(`INSERT OR REPLACE INTO users (id, password) VALUES (?, ?)`, [
     "34025",
     "test",
   ]);
